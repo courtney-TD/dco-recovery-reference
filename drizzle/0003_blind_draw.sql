@@ -1,0 +1,1 @@
+ALTER TABLE operations ADD COLUMN blind_draw INTEGER NOT NULL DEFAULT 0;
