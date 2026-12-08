@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "operation": "BLACKBIRD",
+  "source": "https://www.figma.com/design/ENimC1zzTe7LE72DgyaU1u",
+  "records": [
+    {
+      "id": "ARC-003",
+      "reference": "CI/63/041",
+      "title": "Original exercise authorisation",
+      "date": "November 1963",
+      "department": "Office of the Chief of Intelligence",
+      "classification": "SECRET",
+      "category": "shared",
+      "transmission": "A02",
+      "prerequisite": null,
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-003-01.png",
+          "figmaNode": "2:3",
+          "kind": "document"
+        },
+        {
+          "number": 2,
+          "filename": "ARC-003-02.png",
+          "figmaNode": "20:3",
+          "kind": "exhibit"
+        }
+      ]
+    },
+    {
+      "id": "ARC-004",
+      "reference": "CI/63/041-R",
+      "title": "Preliminary security findings",
+      "date": "November 1963",
+      "department": "Departmental Security Review",
+      "classification": "SECRET",
+      "category": "shared",
+      "transmission": "004",
+      "prerequisite": null,
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-004-01.png",
+          "figmaNode": "2:39",
+          "kind": "document"
+        },
+        {
+          "number": 2,
+          "filename": "ARC-004-02.png",
+          "figmaNode": "20:19",
+          "kind": "exhibit"
+        }
+      ]
+    },
+    {
+      "id": "ARC-005",
+      "reference": "SC/93/028",
+      "title": "Selection committee proceedings",
+      "date": "1993",
+      "department": "Selection Committee Secretariat",
+      "classification": "SECRET",
+      "category": "shared",
+      "transmission": "005B",
+      "prerequisite": null,
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-005-01.png",
+          "figmaNode": "2:78",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "ARC-006",
+      "reference": "SEC-026/A",
+      "title": "Archive access audit",
+      "date": "1993",
+      "department": "Office of Internal Security",
+      "classification": "SECRET",
+      "category": "shared",
+      "transmission": "020B",
+      "prerequisite": null,
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-006-01.png",
+          "figmaNode": "2:119",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "ARC-010",
+      "reference": "CI/87/063",
+      "title": "Records retention instruction",
+      "date": "1987",
+      "department": "Office of the Chief of Intelligence",
+      "classification": "SECRET",
+      "category": "shared",
+      "transmission": "020B",
+      "prerequisite": null,
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-010-01.png",
+          "figmaNode": "11:95",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "ARC-007",
+      "reference": "SI/93/022",
+      "title": "Recording handling instruction",
+      "date": "1993",
+      "department": "Signals Intelligence",
+      "classification": "SECRET",
+      "category": "shared",
+      "transmission": "022B",
+      "prerequisite": null,
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-007-01.png",
+          "figmaNode": "11:3",
+          "kind": "document"
+        },
+        {
+          "number": 2,
+          "filename": "ARC-007-02.png",
+          "figmaNode": "20:35",
+          "kind": "exhibit"
+        }
+      ]
+    },
+    {
+      "id": "ARC-012",
+      "reference": "CI/64",
+      "title": "Founding recommendation",
+      "date": "January 1964",
+      "department": "Office of the Chief of Intelligence",
+      "classification": "SECRET",
+      "category": "shared",
+      "transmission": "027",
+      "prerequisite": null,
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-012-01.png",
+          "figmaNode": "11:151",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "ARC-019",
+      "reference": "TS/93/041",
+      "title": "Maintenance exception report",
+      "date": "1993",
+      "department": "Technical Services",
+      "classification": "SECRET",
+      "category": "hidden",
+      "transmission": null,
+      "prerequisite": "ARC-006",
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-019-01.png",
+          "figmaNode": "15:3",
+          "kind": "document"
+        },
+        {
+          "number": 2,
+          "filename": "ARC-019-02.png",
+          "figmaNode": "20:51",
+          "kind": "exhibit"
+        }
+      ]
+    },
+    {
+      "id": "ARC-020",
+      "reference": "AR/87/116",
+      "title": "Disposal certificate",
+      "date": "1987",
+      "department": "Directorate Archives",
+      "classification": "SECRET",
+      "category": "hidden",
+      "transmission": null,
+      "prerequisite": "ARC-019",
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-020-01.png",
+          "figmaNode": "15:33",
+          "kind": "document"
+        },
+        {
+          "number": 2,
+          "filename": "ARC-020-02.png",
+          "figmaNode": "19:7",
+          "kind": "exhibit"
+        }
+      ]
+    },
+    {
+      "id": "ARC-021",
+      "reference": "AR/87/116-A",
+      "title": "Personal routing slip",
+      "date": "1987",
+      "department": "Directorate Archives",
+      "classification": "SECRET",
+      "category": "hidden",
+      "transmission": null,
+      "prerequisite": "ARC-020",
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-021-01.png",
+          "figmaNode": "15:69",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "ARC-022",
+      "reference": "D/63/04",
+      "title": "Supplementary accession record",
+      "date": "1987–1993",
+      "department": "Directorate Archives",
+      "classification": "SECRET",
+      "category": "hidden",
+      "transmission": null,
+      "prerequisite": "ARC-021",
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-022-01.png",
+          "figmaNode": "15:74",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "ARC-008",
+      "reference": "FR/74/018",
+      "title": "Historical candidate assessment",
+      "date": "1974",
+      "department": "Field Recruitment",
+      "classification": "CONFIDENTIAL",
+      "category": "optional",
+      "transmission": null,
+      "prerequisite": "ARC-004",
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-008-01.png",
+          "figmaNode": "11:34",
+          "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "ARC-017",
+      "reference": "AS/214/09",
+      "title": "Missing kettle incident",
+      "date": "6 October 1989",
+      "department": "Administrative Services",
+      "classification": "INTERNAL",
+      "category": "optional",
+      "transmission": null,
+      "prerequisite": "ARC-006",
+      "pages": [
+        {
+          "number": 1,
+          "filename": "ARC-017-01.png",
+          "figmaNode": "25:88",
+          "kind": "document"
+        }
+      ]
+    }
+  ],
+  "reserved": [
+    "ARC-009",
+    "ARC-011"
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "recordings": [
+    {
+      "id": "004",
+      "filename": "004 — Preliminary observations.mp3",
+      "bytes": 346706,
+      "sha256": "9507afaf667df1571ec60221ef170517c6ebbbc6af83dc5cdad71ddf228d4fde",
+      "duration_seconds": 20.61,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "008B",
+      "filename": "008B — Interim field assessment.mp3",
+      "bytes": 559030,
+      "sha256": "868030b405e05cc4ce4f2cd8d79d24d00be87a6015998808fc46ad931361d1db",
+      "duration_seconds": 33.88,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "production_master_only",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "008B",
+      "filename": "008B — Interim field assessment.mp4",
+      "bytes": 32636741,
+      "sha256": "e264d3c67c53a42b97cf51b5c0802d91e66ac05b8d127d2e4a5eff67dadeb4e7",
+      "duration_seconds": 51.16,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "011B",
+      "filename": "011B — Final operational advisory.mp3",
+      "bytes": 396443,
+      "sha256": "f0020e382550ab8978869fdf50364b0e6b881343263056ef3c834b8e4c883569",
+      "duration_seconds": 23.72,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "012",
+      "filename": "012 — Assessment concluded Single winner.mp4",
+      "bytes": 35741970,
+      "sha256": "3822db2597299afdb1457aa99a3b0af0e48576ff63db45e6b269bd1c4a7bfcd3",
+      "duration_seconds": 55.83,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "012",
+      "filename": "012 — Assessment concluded-Single winner.mp3",
+      "bytes": 681910,
+      "sha256": "943efe46c7496d05786f17aaa79b45556af5008bf4790a49e21e214184552753",
+      "duration_seconds": 41.56,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "production_master_only",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "016",
+      "filename": "016 — Assessment concluded-No winner.mp3",
+      "bytes": 469586,
+      "sha256": "d44fa620d88d71d32b033cffa7ab77d795d4ea9b2751707a1332fb4b8cdd9367",
+      "duration_seconds": 28.29,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "022B",
+      "filename": "022B — Intercepted conversation.m4a",
+      "bytes": 1852807,
+      "sha256": "6c56bf4151e606c01402cac267500bd2a9e8622d0b904e089d28bf84073fc1bc",
+      "duration_seconds": 114.345,
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "027",
+      "filename": "027 — The revelation.mp3",
+      "bytes": 414834,
+      "sha256": "598689863b791abfb2e5de9549561538a0c79125d2110d7593daa10d1754f2f0",
+      "duration_seconds": 24.87,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "production_master_only",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "027",
+      "filename": "027 — The revelation.mp4",
+      "bytes": 26784721,
+      "sha256": "3aff0dc3971616e6b94b8f3f0781516ce83d5347c102604a86e59ecb8fddd69c",
+      "duration_seconds": 42.41,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "A01",
+      "filename": "A01 — Tactical capabilities authorised.mp3",
+      "bytes": 842406,
+      "sha256": "62045b7c576157badff94e95c0c8264b80bad0ccaa853ad2591b818c0441198b",
+      "duration_seconds": 51.59,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "A02",
+      "filename": "A02 — Counterintelligence briefing.mp3",
+      "bytes": 972391,
+      "sha256": "bb72af401a5206a3d587437596603fcb5afb9a964bf58f0d55c375117366123c",
+      "duration_seconds": 59.72,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "A03",
+      "filename": "A03 — Special Operations.mp3",
+      "bytes": 503023,
+      "sha256": "e11050d6df971bf7887d2a90153bcaaeef54c3375ad407f170b3556c7058fb3e",
+      "duration_seconds": 30.38,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "A04",
+      "filename": "A04 — Resupply authorised.mp3",
+      "bytes": 500515,
+      "sha256": "e7e1bc729f739bfe6ef2a4e79ee8f608c2e083b4ac2e59ffd8f1d51b9c8ec4d9",
+      "duration_seconds": 30.22,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "A06",
+      "filename": "A06 — Final verification.mp3",
+      "bytes": 484900,
+      "sha256": "79a24b929e356ecd932db7d1129213c4eb37fd37dbdb74e78b96159f70701863",
+      "duration_seconds": 30.3,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "A07",
+      "filename": "A07 — Assessment concluded-Joint winners.mp3",
+      "bytes": 483379,
+      "sha256": "c19cbf7c455fb2cbb753bd5752f8b7c46036ab755301dab553231ce7fb8ce238",
+      "duration_seconds": 29.15,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "A08",
+      "filename": "A08 — Assessment concluded-Early closure, no winner.mp3",
+      "bytes": 383905,
+      "sha256": "0a533079357aa1adac49a20f452a4ae6b626131b51260959cb091aabc42e3ffd",
+      "duration_seconds": 22.94,
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "role": "primary",
+      "availability": "uploaded_metadata_verified"
+    },
+    {
+      "id": "001",
+      "filename": "001 — Recruitment briefing.mp4",
+      "role": "primary",
+      "availability": "user_reports_complete_pending_upload"
+    }
+  ],
+  "document_candidates": [
+    {
+      "id": "005B",
+      "filename": "a_scanned_high_contrast_black_and_white_grayscale.png",
+      "available": true,
+      "status": "hold_for_copy_and_logo_QA"
+    },
+    {
+      "id": "020B",
+      "filename": "a_high_contrast_black_and_white_photocopied_docume.png",
+      "available": true,
+      "status": "hold_for_copy_and_logo_QA"
+    },
+    {
+      "id": "009B",
+      "filename": "a_gritty_black_and_white_photocopied_classified_do.png",
+      "available": true,
+      "status": "hold_for_copy_and_logo_QA"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "DCO_Mission_Library_v3.2_release_candidate.csv",
+  "sha256": "1fd8a35dc94c379cb62cca1f567a26073573e4c2220abb2ccd254f2f66ed0555",
+  "count": 90,
+  "profiles": [
+    "text",
+    "voice",
+    "full",
+    "mixed",
+    "singleVoice",
+    "singleCamera"
+  ],
+  "seedsPerProfile": 100,
+  "allocations": 600,
+  "replacements": 9000,
+  "protocolActions": 1200,
+  "minimumReserve": 11,
+  "approval": "Explicit per-operation import and approval tested; source edits and unauthorised approval rejected",
+  "status": "passed"
+}

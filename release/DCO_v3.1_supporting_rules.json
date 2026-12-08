@@ -1,0 +1,256 @@
+{
+  "source": "DCO_Mission_Integrity_Audit_v3.1.xlsx",
+  "sha256": "26310b206aa61e5dea7e7a3855240f32bf74d8bc32087547b41cbd909374a60a",
+  "authority": "Supporting integrity audit and shared rules only. v3.2 supersedes all v3.1 mission candidates. Implementation brief preserves November 1963 and 1993 fictional present; conflicting proposed workbook dates are not adopted.",
+  "sheets": {
+    "Read first": [
+      [
+        "DCO / MISSION INTEGRITY AUDIT",
+        "v3.1 review candidate | 6 December 2026"
+      ],
+      [
+        "Source",
+        "DCO_Mission_Library_v3.0_draft.csv and DCO_Mission_Metadata_v3.0_draft.csv, previous conversation artifacts."
+      ],
+      [
+        "Scope",
+        "All 108 source rows individually reviewed; no new missions. Candidate conditions proposed for review, no approval or import."
+      ],
+      [
+        "Decision rule",
+        "Clarity and naturalness take precedence over catalogue size. Existing objective references preserved; withdrawn entries remain in audit."
+      ],
+      [
+        "Candidate count",
+        97
+      ],
+      [
+        "Withdrawn",
+        11
+      ],
+      [
+        "Difficulty",
+        "Editorial hypotheses, not measured success probabilities. Direct requests generally accessible; elicited exact behaviour generally standard; repeated/multi-target generally stretch; availability matters."
+      ],
+      [
+        "Controls",
+        "Rules sheet applies to every candidate. Review rule and objective together; publish short objective plus success condition before play."
+      ],
+      [
+        "Intelligence",
+        "Genuine clues copied for review only. All DECOY examples invalidated pending semantic non-match review against active objectives."
+      ],
+      [
+        "Timing",
+        "Provisional working-hour gates. Replacement at actual effective time; cross-day missions need future eligible day. No new gameplay rule activated."
+      ],
+      [
+        "Feasibility",
+        "Static integer allocation checks use initial 2/3/1, one/two reserves per difficulty per player, unique refs, two written-compatible initial missions, camera cap one, family cap two. Reserves exclude future-day requirements; does not model all dynamic sequences or exposure."
+      ],
+      [
+        "Historical canon",
+        "1993 working proposal; archive and interface visual standards in Historical continuity sheet. Real dates govern actual scheduling."
+      ],
+      [
+        "Launch gate",
+        "Human calibration, live allocator validation, approved objective/clue pairings, explicit platform-supported reaction list, and approval required."
+      ]
+    ],
+    "Shared rules": [
+      [
+        "Rule",
+        "Proposed operational definition"
+      ],
+      [
+        "Eligible attempt",
+        "Only enrolled consenting operatives and an active assigned revision; owner deliberately initiates or steers a real low-stakes interaction. Incidental overhearing, pre-assignment events, staged outcomes and collusion fail."
+      ],
+      [
+        "Direct request",
+        "Permitted only where the candidate condition explicitly allows an ordinary request. For elicited behaviours, do not request the required response, suggest it as an answer, show it for copying, or supply an exact phrase during the attempt, except where the rule expressly requires a setup."
+      ],
+      [
+        "Exact phrases",
+        "Case-insensitive in writing; consecutive whole words in order; punctuation between words permitted only as normal sentence punctuation. No substitution, translation, paraphrase or quotation of an answer cue. Spoken variants must contain the stated words."
+      ],
+      [
+        "Independent response",
+        "Target supplies their own response to the interaction. No rehearsal, forwarding/copying an answer you supplied, asking them to help win, or revealing the objective before completion."
+      ],
+      [
+        "Separate exchange",
+        "A separate call or distinct written conversation after the previous exchange has ended, with at least 30 minutes elapsed. For cross-day missions use separate eligible working days. This 30-minute convention is a proposed rule, requiring approval."
+      ],
+      [
+        "Multi-event record",
+        "Record first event and any required preselected phrase/topic privately in the terminal; no covert recordings. The final required event establishes accomplishment time. A valid catch before final completion compromises the slot."
+      ],
+      [
+        "Multi-target",
+        "Different enrolled targets, separately approached, no sharing answers or hints from one to another. Each confirms their own participation; both required for credit."
+      ],
+      [
+        "Consent",
+        "One ordinary request where allowed; refusal ends that attempt. No client material, sensitive information, fake work demands, recordings, coerced camera activation or disrupted work."
+      ],
+      [
+        "Verification",
+        "Witness sees only the objective and facts needed to verify. Their explicit confirmation supports scoring; disputed wording or chronology goes to impartial Mission Control. No credit by silence."
+      ],
+      [
+        "Media",
+        "Native reactions and message bodies are separate. GIF means animated GIF, not video. Platform-specific emoji sets and grapheme handling must be defined and tested before enabling such missions."
+      ],
+      [
+        "Difficulty",
+        "Same score per mission. Classification describes expected opportunity and covert execution difficulty, not target labour. Recalibrate with actual eligible opportunities and time-to-success."
+      ],
+      [
+        "Replacement",
+        "Preserve slot and comparable difficulty; compatible channel, remaining working time, target availability, exposure and sufficient reserves. Revalidate at effective time; no invalid late assignment."
+      ],
+      [
+        "Intelligence",
+        "RECON clue must map to exactly the approved revision, remain partial, and be equally formatted whether true or decoy. A DECOY candidate must describe none of the target active objectives. No candidate is approved merely because it comes from another row."
+      ]
+    ],
+    "Allocation checks": [
+      [
+        "Roster",
+        "Reserves per difficulty per player",
+        "Distinct total required",
+        "Result",
+        "Solver detail"
+      ],
+      [
+        "5 full",
+        1,
+        45,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 full",
+        2,
+        60,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 camera-free",
+        1,
+        45,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 camera-free",
+        2,
+        60,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "1 text-only + 4 full",
+        1,
+        45,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "1 text-only + 4 full",
+        2,
+        60,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 text-only",
+        1,
+        45,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 text-only",
+        2,
+        60,
+        "Infeasible",
+        "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      ],
+      [
+        "5 text-media",
+        1,
+        45,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 text-media",
+        2,
+        60,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 voice/text",
+        1,
+        45,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "5 voice/text",
+        2,
+        60,
+        "Feasible",
+        "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+      ],
+      [
+        "Scope limitation",
+        null,
+        null,
+        null,
+        "Static feasibility only; time gate limited to excluding cross-day reserves. Does not prove live allocation, repeated exposure, dynamic remaining hours or human balance."
+      ]
+    ],
+    "Historical continuity": [
+      [
+        "Period / layer",
+        "Visual production standard",
+        "Continuity check"
+      ],
+      [
+        "Pre-network era (proposed before 1983)",
+        "Original physical artefacts: typewritten memoranda, carbon copies, period letterheads, stamps, film prints, analogue recordings. Use material-specific age and wear.",
+        "No original DCO terminal screen, modern UI or post-date object. Scanning overlay belongs to later accession."
+      ],
+      [
+        "Early network (proposed 1983–1988)",
+        "Early character terminals, sparse green or amber phosphor, low-resolution raster or vector graphics; monochrome printouts and dated analogue video.",
+        "Earlier hardware and interface generation distinguish it from the 1993 system."
+      ],
+      [
+        "November 1989 incident",
+        "Period-appropriate security stills, grainy low-light analogue surveillance, source timecode when appropriate; operative retains distinctive hat.",
+        "Four years before proposed present. Modest degradation rather than ancient-looking sepia; maintain existing character identity."
+      ],
+      [
+        "1990–1992 transition",
+        "Incremental electronic upgrades, recognisable evolving terminal layout, dated memos and internal technical records.",
+        "Historical system may resemble current network but must carry prior version and creation date."
+      ],
+      [
+        "1993 fictional present (proposed)",
+        "Current CRT terminal, contemporary-to-setting wardrobe and hardware, clean electronic UI, current transmissions and personnel records.",
+        "Current records have no artificial historical ageing. Fictional date is separate from actual game calendar."
+      ],
+      [
+        "Archive display in 1993",
+        "Current electronic catalogue wrapper around the original scan, still or video. Separate CREATED / RECORDED from DIGITISED / ACCESSED dates.",
+        "Green screen treatment applies to display layer, not necessarily original photograph or paper. Never put parchment or paper textures into native software."
+      ]
+    ]
+  }
+}
